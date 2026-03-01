@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@netlify/plugin-nextjs": "^5.15.8",
     "@walletconnect/client": "^1.8.0",
     "@walletconnect/modal": "^2.7.0",
     "@walletconnect/qrcode-modal": "^1.8.0",
