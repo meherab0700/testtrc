@@ -14,10 +14,15 @@
     "@walletconnect/modal": "^2.7.0",
     "@walletconnect/qrcode-modal": "^1.8.0",
     "@walletconnect/sign-client": "^2.23.7",
+    "axios": "^1.13.6",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.3",
     "next": "16.1.6",
     "qrcode": "^1.5.4",
     "react": "19.2.3",
     "react-dom": "19.2.3",
+    "thirdweb": "^5.119.0",
     "tronweb": "^6.2.1"
   },
   "devDependencies": {
